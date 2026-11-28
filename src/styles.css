@@ -9,20 +9,20 @@
   --bg-card: rgba(15, 23, 42, 0.6);
   --bg-card-hover: rgba(30, 41, 59, 0.7);
   --bg-card-solid: #090e24;
-  
+
   --primary-blue: #1d4ed8;
   --primary-blue-hover: #2563eb;
   --primary-navy: #000033;
   --accent-soft-blue: #3b82f6;
-  
+
   --border-subtle: rgba(255, 255, 255, 0.08);
   --border-card: rgba(255, 255, 255, 0.12);
   --border-hover: rgba(59, 130, 246, 0.4);
-  
+
   --text-main: #ffffff;
   --text-muted: #94a3b8;
   --text-light: #e2e8f0;
-  
+
   --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -47,15 +47,31 @@ body {
   min-height: 100vh;
 }
 
+/* Body scroll lock when dialog/modal or mobile menu is open */
+html.modal-open,
+body.modal-open,
+html.menu-open,
+body.menu-open {
+  overflow: hidden !important;
+  touch-action: none;
+}
+
 /* Headings matching dotr.in */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-display);
   letter-spacing: -0.025em;
   font-weight: 700;
   color: #ffffff;
 }
 
-code, pre, .font-mono {
+code,
+pre,
+.font-mono {
   font-family: var(--font-mono);
 }
 
@@ -218,8 +234,12 @@ code, pre, .font-mono {
    ANIMATIONS: MARQUEE TICKER & SUBTLE FLOATS
    ========================================================================== */
 @keyframes marquee {
-  0% { transform: translateX(0%); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .animate-marquee {
@@ -233,8 +253,13 @@ code, pre, .font-mono {
 }
 
 @keyframes floatGentle {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
 }
 
 .animate-float-gentle {
@@ -243,7 +268,9 @@ code, pre, .font-mono {
 
 /* Accessibility: Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
-  *, ::before, ::after {
+  *,
+  ::before,
+  ::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;

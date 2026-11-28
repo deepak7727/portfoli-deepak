@@ -1,4 +1,12 @@
-import { Component, HostListener, signal, inject, PLATFORM_ID, OnInit } from '@angular/core';
+import {
+  Component,
+  HostListener,
+  signal,
+  inject,
+  PLATFORM_ID,
+  OnInit,
+  effect,
+} from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { PortfolioService } from '../../core/services/portfolio.service';
 
@@ -112,10 +120,15 @@ import { PortfolioService } from '../../core/services/portfolio.service';
         </div>
       </div>
 
-      <!-- Mobile Full-Screen Dropdown -->
+      <!-- Mobile Backdrop & Full-Screen Dropdown -->
       @if (mobileMenuOpen()) {
         <div
-          class="md:hidden fixed inset-x-4 top-20 bg-slate-900/95 backdrop-blur-2xl border border-white/10 rounded-3xl p-6 shadow-2xl"
+          class="md:hidden fixed inset-0 z-40 bg-black/60 backdrop-blur-sm cursor-pointer"
+          (click)="mobileMenuOpen.set(false)"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="md:hidden fixed inset-x-4 top-20 z-50 bg-slate-900/95 backdrop-blur-2xl border border-white/10 rounded-3xl p-6 shadow-2xl"
         >
           <div class="flex flex-col gap-3">
             @for (item of navItems; track item.id) {
@@ -174,6 +187,20 @@ export class NavbarComponent implements OnInit {
   readonly activeSection = signal<string>('hero');
   readonly mobileMenuOpen = signal<boolean>(false);
 
+  constructor() {
+    effect(() => {
+      const isOpen = this.mobileMenuOpen();
+      if (!isPlatformBrowser(this.platformId)) return;
+      if (isOpen) {
+        document.body.classList.add('menu-open');
+        document.documentElement.classList.add('menu-open');
+      } else {
+        document.body.classList.remove('menu-open');
+        document.documentElement.classList.remove('menu-open');
+      }
+    });
+  }
+
   readonly navItems = [
     { id: 'hero', label: 'Home' },
     { id: 'capabilities', label: 'Capabilities' },
@@ -205,6 +232,13 @@ export class NavbarComponent implements OnInit {
       }
     }
   }
+  @HostListener('document:keydown.escape')
+  onEscapeKey(): void {
+    if (this.mobileMenuOpen()) {
+      this.mobileMenuOpen.set(false);
+    }
+  }
+
   toggleMobileMenu(): void {
     this.mobileMenuOpen.update((v) => !v);
   }

@@ -231,118 +231,118 @@ export class PortfolioService {
         { label: 'Network', value: 'Offline-First Sync' },
       ],
     },
-    {
-      id: 'ecommerce-platform',
-      title: 'Universal B2C Commerce Platform',
-      subtitle: 'Omnichannel Shopping & Checkout Mobile Solution',
-      category: 'E-Commerce',
-      platform: 'Flutter / iOS & Android',
-      featured: false,
-      tags: ['Flutter', 'Riverpod', 'Stripe', 'Razorpay', 'Firebase FCM', 'Dark Mode'],
-      architecture: 'Clean Architecture with Riverpod & Repository Pattern',
-      description:
-        'A modular, high-conversion mobile shopping application featuring interactive product browsing, real-time inventory updates, persistent cart management, role-based dark mode, and multi-gateway checkout with Stripe and Razorpay.',
-      keyFeatures: [
-        'Dynamic product discovery with categorized catalogs, filters, and local favorites',
-        'Seamless multi-gateway payment processing supporting Stripe and Razorpay',
-        'Real-time push notifications for order status, tracking, and promotional flash deals',
-        'Role-based dynamic theming with instant dark/light mode switching',
-        'Secure checkout with cached shipping addresses and card tokenization',
-      ],
-      challenges:
-        'Ensuring zero dropped orders during payment handshakes across varied payment gateways and native 3D Secure verification flows.',
-      solution:
-        'Implemented idempotent payment webhooks and resilient local state rollbacks using Riverpod state notifiers.',
-      myContribution:
-        'Designed and built the checkout funnel, integrated payment SDKs, implemented push notifications via Firebase, and built responsive cart components.',
-      thumbnail: 'assets/projects/invoicemaker-create.png',
-      screenshots: [
-        {
-          url: 'assets/projects/invoicemaker-create.png',
-          caption: 'Dynamic Product Configuration & Checkout Builder',
-        },
-        {
-          url: 'assets/projects/invoicemaker-analytics.png',
-          caption: 'Order History & Status Tracking',
-        },
-      ],
-      stats: [
-        { label: 'Payments', value: 'Stripe & Razorpay' },
-        { label: 'Notifications', value: 'Firebase FCM' },
-        { label: 'UX', value: 'Adaptive Dark Theming' },
-      ],
-    },
-    {
-      id: 'soundwave-player',
-      title: 'SoundWave Music Engine',
-      subtitle: 'High-Fidelity Audio & Local Library Player',
-      category: 'Media & Utility',
-      platform: 'Flutter / Android & iOS',
-      featured: false,
-      tags: ['Flutter', 'Dart', 'on_audio_query', 'Audio Service', 'GetX', 'Equalizer'],
-      architecture: 'Event-driven Audio Architecture with Android Native Service integration',
-      description:
-        'A hardware-accelerated local audio player scanning on-device media with rich metadata extraction, custom playlist management, audio equalizer controls, and persistent notification playback controls.',
-      keyFeatures: [
-        'Hardware-accelerated audio queries parsing thousands of local tracks in seconds',
-        'Background playback service with lock screen and notification media controls',
-        'Custom 5-band equalizer with bass boost and virtualizer presets',
-        'Smart dynamic playlist creation, favorite tracks, and artist sorting',
-      ],
-      challenges: 'Background process termination by battery-saver algorithms on Android devices.',
-      solution:
-        'Configured robust foreground services with media session callbacks to maintain uninterrupted playback.',
-      myContribution:
-        'Built media library querying engine, background audio service connector, and interactive waveform playback UI.',
-      thumbnail: 'assets/projects/hisabpro-transactions.png',
-      screenshots: [
-        {
-          url: 'assets/projects/hisabpro-transactions.png',
-          caption: 'Media Library Stream & Playback Manager',
-        },
-      ],
-      stats: [
-        { label: 'Playback', value: 'Background Foreground Service' },
-        { label: 'Media Query', value: 'Sub-second Local Index' },
-        { label: 'Engine', value: '5-Band Audio Equalizer' },
-      ],
-    },
-    {
-      id: 'streampulse-video',
-      title: 'StreamPulse Online Video Player',
-      subtitle: 'Adaptive Streaming & Community Engagement App',
-      category: 'Media & Utility',
-      platform: 'Flutter / Android & iOS',
-      featured: false,
-      tags: ['Flutter', 'Firebase Auth', 'FCM', 'HLS Streaming', 'Video Player', 'ExoPlayer'],
-      architecture: 'BLoC Pattern with Firebase Backend Services',
-      description:
-        'Modern video streaming mobile application incorporating authenticated user watchlists, HLS adaptive bitrate streaming, push notifications for new releases, and interactive video playback controls.',
-      keyFeatures: [
-        'Adaptive bitrate video playback for seamless streaming on varying connections',
-        'User authentication and profile management via Firebase Authentication',
-        'Interactive playback speed, resolution switching, and full-screen gesture controls',
-        'Automated engagement notifications powered by Firebase Cloud Messaging',
-      ],
-      challenges:
-        'Buffering jitter on slow mobile networks and preserving playback state across orientation changes.',
-      solution:
-        'Configured ExoPlayer buffer pre-caching and state preservation across full-screen transitions.',
-      myContribution:
-        'Implemented Firebase Authentication, Cloud Messaging triggers, and customized the video player overlay with gesture controls.',
-      thumbnail: 'assets/projects/hisabpro-dashboard.png',
-      screenshots: [
-        {
-          url: 'assets/projects/hisabpro-dashboard.png',
-          caption: 'Streaming Content Feed & Watchlist',
-        },
-      ],
-      stats: [
-        { label: 'Streaming', value: 'HLS / ExoPlayer' },
-        { label: 'Auth', value: 'Firebase Authentication' },
-        { label: 'Engagement', value: 'Cloud Messaging (FCM)' },
-      ],
-    },
+    // {
+    //   id: 'ecommerce-platform',
+    //   title: 'Universal B2C Commerce Platform',
+    //   subtitle: 'Omnichannel Shopping & Checkout Mobile Solution',
+    //   category: 'E-Commerce',
+    //   platform: 'Flutter / iOS & Android',
+    //   featured: false,
+    //   tags: ['Flutter', 'Riverpod', 'Stripe', 'Razorpay', 'Firebase FCM', 'Dark Mode'],
+    //   architecture: 'Clean Architecture with Riverpod & Repository Pattern',
+    //   description:
+    //     'A modular, high-conversion mobile shopping application featuring interactive product browsing, real-time inventory updates, persistent cart management, role-based dark mode, and multi-gateway checkout with Stripe and Razorpay.',
+    //   keyFeatures: [
+    //     'Dynamic product discovery with categorized catalogs, filters, and local favorites',
+    //     'Seamless multi-gateway payment processing supporting Stripe and Razorpay',
+    //     'Real-time push notifications for order status, tracking, and promotional flash deals',
+    //     'Role-based dynamic theming with instant dark/light mode switching',
+    //     'Secure checkout with cached shipping addresses and card tokenization',
+    //   ],
+    //   challenges:
+    //     'Ensuring zero dropped orders during payment handshakes across varied payment gateways and native 3D Secure verification flows.',
+    //   solution:
+    //     'Implemented idempotent payment webhooks and resilient local state rollbacks using Riverpod state notifiers.',
+    //   myContribution:
+    //     'Designed and built the checkout funnel, integrated payment SDKs, implemented push notifications via Firebase, and built responsive cart components.',
+    //   thumbnail: 'assets/projects/invoicemaker-create.png',
+    //   screenshots: [
+    //     {
+    //       url: 'assets/projects/invoicemaker-create.png',
+    //       caption: 'Dynamic Product Configuration & Checkout Builder',
+    //     },
+    //     {
+    //       url: 'assets/projects/invoicemaker-analytics.png',
+    //       caption: 'Order History & Status Tracking',
+    //     },
+    //   ],
+    //   stats: [
+    //     { label: 'Payments', value: 'Stripe & Razorpay' },
+    //     { label: 'Notifications', value: 'Firebase FCM' },
+    //     { label: 'UX', value: 'Adaptive Dark Theming' },
+    //   ],
+    // },
+    // {
+    //   id: 'soundwave-player',
+    //   title: 'SoundWave Music Engine',
+    //   subtitle: 'High-Fidelity Audio & Local Library Player',
+    //   category: 'Media & Utility',
+    //   platform: 'Flutter / Android & iOS',
+    //   featured: false,
+    //   tags: ['Flutter', 'Dart', 'on_audio_query', 'Audio Service', 'GetX', 'Equalizer'],
+    //   architecture: 'Event-driven Audio Architecture with Android Native Service integration',
+    //   description:
+    //     'A hardware-accelerated local audio player scanning on-device media with rich metadata extraction, custom playlist management, audio equalizer controls, and persistent notification playback controls.',
+    //   keyFeatures: [
+    //     'Hardware-accelerated audio queries parsing thousands of local tracks in seconds',
+    //     'Background playback service with lock screen and notification media controls',
+    //     'Custom 5-band equalizer with bass boost and virtualizer presets',
+    //     'Smart dynamic playlist creation, favorite tracks, and artist sorting',
+    //   ],
+    //   challenges: 'Background process termination by battery-saver algorithms on Android devices.',
+    //   solution:
+    //     'Configured robust foreground services with media session callbacks to maintain uninterrupted playback.',
+    //   myContribution:
+    //     'Built media library querying engine, background audio service connector, and interactive waveform playback UI.',
+    //   thumbnail: 'assets/projects/hisabpro-transactions.png',
+    //   screenshots: [
+    //     {
+    //       url: 'assets/projects/hisabpro-transactions.png',
+    //       caption: 'Media Library Stream & Playback Manager',
+    //     },
+    //   ],
+    //   stats: [
+    //     { label: 'Playback', value: 'Background Foreground Service' },
+    //     { label: 'Media Query', value: 'Sub-second Local Index' },
+    //     { label: 'Engine', value: '5-Band Audio Equalizer' },
+    //   ],
+    // },
+    // {
+    //   id: 'streampulse-video',
+    //   title: 'StreamPulse Online Video Player',
+    //   subtitle: 'Adaptive Streaming & Community Engagement App',
+    //   category: 'Media & Utility',
+    //   platform: 'Flutter / Android & iOS',
+    //   featured: false,
+    //   tags: ['Flutter', 'Firebase Auth', 'FCM', 'HLS Streaming', 'Video Player', 'ExoPlayer'],
+    //   architecture: 'BLoC Pattern with Firebase Backend Services',
+    //   description:
+    //     'Modern video streaming mobile application incorporating authenticated user watchlists, HLS adaptive bitrate streaming, push notifications for new releases, and interactive video playback controls.',
+    //   keyFeatures: [
+    //     'Adaptive bitrate video playback for seamless streaming on varying connections',
+    //     'User authentication and profile management via Firebase Authentication',
+    //     'Interactive playback speed, resolution switching, and full-screen gesture controls',
+    //     'Automated engagement notifications powered by Firebase Cloud Messaging',
+    //   ],
+    //   challenges:
+    //     'Buffering jitter on slow mobile networks and preserving playback state across orientation changes.',
+    //   solution:
+    //     'Configured ExoPlayer buffer pre-caching and state preservation across full-screen transitions.',
+    //   myContribution:
+    //     'Implemented Firebase Authentication, Cloud Messaging triggers, and customized the video player overlay with gesture controls.',
+    //   thumbnail: 'assets/projects/hisabpro-dashboard.png',
+    //   screenshots: [
+    //     {
+    //       url: 'assets/projects/hisabpro-dashboard.png',
+    //       caption: 'Streaming Content Feed & Watchlist',
+    //     },
+    //   ],
+    //   stats: [
+    //     { label: 'Streaming', value: 'HLS / ExoPlayer' },
+    //     { label: 'Auth', value: 'Firebase Authentication' },
+    //     { label: 'Engagement', value: 'Cloud Messaging (FCM)' },
+    //   ],
+    // },
   ]);
 
   readonly experience = signal<Experience[]>([
@@ -580,6 +580,16 @@ export class PortfolioService {
       gradeOrSpecialization: 'Mathematical Modeling & Analytical Problem Solving',
     },
   ]);
+
+  readonly selectedProjectModal = signal<Project | null>(null);
+
+  openProjectModal(project: Project): void {
+    this.selectedProjectModal.set(project);
+  }
+
+  closeProjectModal(): void {
+    this.selectedProjectModal.set(null);
+  }
 
   getProjectById(id: string): Project | undefined {
     return this.projects().find((p) => p.id === id);

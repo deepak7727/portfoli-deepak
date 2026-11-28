@@ -4,6 +4,7 @@ import { BackgroundComponent } from './components/background/background.componen
 import { CursorComponent } from './components/cursor/cursor.component';
 import { NavbarComponent } from './components/navbar/navbar.component';
 import { FooterComponent } from './components/footer/footer.component';
+import { ProjectDetailModalComponent } from './components/project-detail-modal/project-detail-modal.component';
 
 @Component({
   selector: 'app-root',
@@ -13,9 +14,10 @@ import { FooterComponent } from './components/footer/footer.component';
     BackgroundComponent,
     CursorComponent,
     NavbarComponent,
-    FooterComponent
+    FooterComponent,
+    ProjectDetailModalComponent,
   ],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {}
